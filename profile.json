@@ -25,7 +25,7 @@
     "greeting": "Hi, I'm",
     "name": "",
     "subtitle": "I build interfaces and small useful tools.",
-    "typing": false,
+    "typing": true,
     "chips": [],
     "avatarShape": "cookie12"
   },
