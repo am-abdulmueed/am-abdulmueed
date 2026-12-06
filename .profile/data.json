@@ -1,6 +1,6 @@
 {
- "key": "53926cc1",
- "stars": 40,
+ "key": "d10fab3b",
+ "stars": 41,
  "contributions": 337,
  "repos": 40,
  "followers": 6,
@@ -15,7 +15,7 @@
   ],
   [
    "HTML",
-   1115403
+   1120460
   ],
   [
    "TypeScript",
@@ -23,7 +23,7 @@
   ],
   [
    "CSS",
-   287171
+   288174
   ],
   [
    "Python",
@@ -220,7 +220,7 @@
    "url": "https://github.com/am-abdulmueed/m3readme",
    "text": "Generate Material 3 Expressive GitHub profile READMEs with live preview, smart handle parsing, custom blocks, and auto-updating stats.",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "JavaScript",
    "topics": [
     "github-profile-readme",
@@ -279,6 +279,26 @@
    "stars": 2,
    "language": "JavaScript",
    "topics": []
+  },
+  {
+   "name": "m3readme",
+   "url": "https://github.com/am-abdulmueed/m3readme",
+   "text": "Generate Material 3 Expressive GitHub profile READMEs with live preview, smart handle parsing, custom blocks, and auto-updating stats.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "github-profile-readme",
+    "material-3",
+    "material-design",
+    "material-you",
+    "profile-generator",
+    "readme-generator",
+    "am-abdulmueed",
+    "developer-tools",
+    "github-actions",
+    "svg-generator"
+   ]
   },
   {
    "name": "pluginstream-docs",
@@ -396,26 +416,6 @@
     "linkinbio",
     "linkinbio-alternative",
     "profile-page"
-   ]
-  },
-  {
-   "name": "m3readme",
-   "url": "https://github.com/am-abdulmueed/m3readme",
-   "text": "Generate Material 3 Expressive GitHub profile READMEs with live preview, smart handle parsing, custom blocks, and auto-updating stats.",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": [
-    "github-profile-readme",
-    "material-3",
-    "material-design",
-    "material-you",
-    "profile-generator",
-    "readme-generator",
-    "am-abdulmueed",
-    "developer-tools",
-    "github-actions",
-    "svg-generator"
    ]
   },
   {
