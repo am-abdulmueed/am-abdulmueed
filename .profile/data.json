@@ -1,0 +1,706 @@
+{
+ "key": "8454861d",
+ "stars": 40,
+ "contributions": 334,
+ "repos": 40,
+ "followers": 6,
+ "languages": [
+  [
+   "Kotlin",
+   3744668
+  ],
+  [
+   "JavaScript",
+   1649912
+  ],
+  [
+   "HTML",
+   1115403
+  ],
+  [
+   "TypeScript",
+   342190
+  ],
+  [
+   "CSS",
+   287171
+  ],
+  [
+   "Python",
+   16742
+  ],
+  [
+   "Ruby",
+   1035
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 7,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 4,
+  "longest": 10
+ },
+ "pins": [
+  {
+   "name": "pluginstream",
+   "url": "https://github.com/am-abdulmueed/pluginstream",
+   "text": "Stream and download movies, TV series and anime.",
+   "fork": false,
+   "stars": 30,
+   "language": "Kotlin",
+   "topics": [
+    "cloudstream",
+    "cloudstream3",
+    "free-movei",
+    "netflix-alternate",
+    "pluginstream",
+    "prime-alternate",
+    "stremio-alternative",
+    "abdulmueed",
+    "am-abdulmueed",
+    "betapix"
+   ]
+  },
+  {
+   "name": "IDE",
+   "url": "https://github.com/am-abdulmueed/IDE",
+   "text": "A lightweight online html, css, and javascript editor and compiler built using nextjs, tailwindcss and shadcn-ui.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "code",
+    "code-editor",
+    "codepen",
+    "codepen-clone",
+    "ide",
+    "nextjs",
+    "online-idecode-editor",
+    "shadcn-ui"
+   ]
+  },
+  {
+   "name": "MySocials",
+   "url": "https://github.com/am-abdulmueed/MySocials",
+   "text": "an open-source link-in-bio tool designed to simplify the management of social media links. Built with Next.js, Shadcn, and MongoDB (updated)",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "javascript",
+    "linkinbio",
+    "linkinbio-alternative",
+    "linktree-clone",
+    "linktree-custom",
+    "nextjs",
+    "nextjs-linktree",
+    "nextjs-project",
+    "nextjs14",
+    "react"
+   ]
+  },
+  {
+   "name": "portfolio",
+   "url": "https://github.com/am-abdulmueed/portfolio",
+   "text": "A modern, high-performance portfolio website built with Next.js 14 and Tailwind CSS. Features immersive Framer Motion animations, glassmorphism UI, dynamic theme switching (Dark/Light/Eye-Care), and a real-time PDF resume generator.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "codebin",
+   "url": "https://github.com/am-abdulmueed/codebin",
+   "text": "an snippets sharing web app with output for developers & non-developers ( in dev )",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ai-catalog",
+   "url": "https://github.com/am-abdulmueed/ai-catalog",
+   "text": "Hand-curated, searchable catalog of 500+ AI tools across 40+ categories - a fast, installable web app with 11 themes, instant search, tool detail views, offline support, SEO & accessibility.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": [
+    "accessibility",
+    "ai",
+    "ai-directory",
+    "ai-tools",
+    "awesome-list",
+    "awesome-lists",
+    "catalog",
+    "curated-list",
+    "dark-mode",
+    "directory"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "pluginstream",
+   "url": "https://github.com/am-abdulmueed/pluginstream",
+   "text": "Stream and download movies, TV series and anime.",
+   "fork": false,
+   "stars": 30,
+   "language": "Kotlin",
+   "topics": [
+    "cloudstream",
+    "cloudstream3",
+    "free-movei",
+    "netflix-alternate",
+    "pluginstream",
+    "prime-alternate",
+    "stremio-alternative",
+    "abdulmueed",
+    "am-abdulmueed",
+    "betapix"
+   ]
+  },
+  {
+   "name": "pluginstream-web",
+   "url": "https://github.com/am-abdulmueed/pluginstream-web",
+   "text": "Official landing page for PluginStream APK – A fast, secure, and open-source premium streaming application for Android. Access ad-free YouTube, global OTT plugins, and regional content in one place.",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": [
+    "pluginstream-addons",
+    "pluginstream-apk",
+    "pluginstream-tv",
+    "pluginstreamextensions"
+   ]
+  },
+  {
+   "name": "nexify",
+   "url": "https://github.com/am-abdulmueed/nexify",
+   "text": "free watch any movie",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "pluginstream-docs",
+   "url": "https://github.com/am-abdulmueed/pluginstream-docs",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "portfolio",
+   "url": "https://github.com/am-abdulmueed/portfolio",
+   "text": "A modern, high-performance portfolio website built with Next.js 14 and Tailwind CSS. Features immersive Framer Motion animations, glassmorphism UI, dynamic theme switching (Dark/Light/Eye-Care), and a real-time PDF resume generator.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ai-base",
+   "url": "https://github.com/am-abdulmueed/ai-base",
+   "text": "Discover & Explore AI Tools & Prompts. Find the best AI chatbots, image generators, and prompts—all in one place. Browse, compare, and access the latest AI tools effortlessly.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "MySocials",
+   "url": "https://github.com/am-abdulmueed/MySocials",
+   "text": "an open-source link-in-bio tool designed to simplify the management of social media links. Built with Next.js, Shadcn, and MongoDB (updated)",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "javascript",
+    "linkinbio",
+    "linkinbio-alternative",
+    "linktree-clone",
+    "linktree-custom",
+    "nextjs",
+    "nextjs-linktree",
+    "nextjs-project",
+    "nextjs14",
+    "react"
+   ]
+  },
+  {
+   "name": "IDE",
+   "url": "https://github.com/am-abdulmueed/IDE",
+   "text": "A lightweight online html, css, and javascript editor and compiler built using nextjs, tailwindcss and shadcn-ui.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": [
+    "code",
+    "code-editor",
+    "codepen",
+    "codepen-clone",
+    "ide",
+    "nextjs",
+    "online-idecode-editor",
+    "shadcn-ui"
+   ]
+  },
+  {
+   "name": "p2p-share",
+   "url": "https://github.com/am-abdulmueed/p2p-share",
+   "text": "an realtime p2p file sharing web app",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "am-abdulmueed",
+   "url": "https://github.com/am-abdulmueed/am-abdulmueed",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "ai-catalog",
+   "url": "https://github.com/am-abdulmueed/ai-catalog",
+   "text": "Hand-curated, searchable catalog of 500+ AI tools across 40+ categories - a fast, installable web app with 11 themes, instant search, tool detail views, offline support, SEO & accessibility.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": [
+    "accessibility",
+    "ai",
+    "ai-directory",
+    "ai-tools",
+    "awesome-list",
+    "awesome-lists",
+    "catalog",
+    "curated-list",
+    "dark-mode",
+    "directory"
+   ]
+  },
+  {
+   "name": "justalink",
+   "url": "https://github.com/am-abdulmueed/justalink",
+   "text": "Linkinbio that lives inside the address bar",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "am-abdulmueed",
+    "link-shortener",
+    "linkinbio",
+    "linkinbio-alternative",
+    "profile-page"
+   ]
+  },
+  {
+   "name": "m3readme",
+   "url": "https://github.com/am-abdulmueed/m3readme",
+   "text": "Generate Material 3 Expressive GitHub profile READMEs with live preview, smart handle parsing, custom blocks, and auto-updating stats.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "github-profile-readme",
+    "material-3",
+    "material-design",
+    "material-you",
+    "profile-generator",
+    "readme-generator",
+    "am-abdulmueed",
+    "developer-tools",
+    "github-actions",
+    "svg-generator"
+   ]
+  },
+  {
+   "name": "am-abdulmueed.github.io",
+   "url": "https://github.com/am-abdulmueed/am-abdulmueed.github.io",
+   "text": "Personal site & open-source portfolio of Abdul Mueed — developer behind PluginStream, an open-source app store for GitHub releases.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": [
+    "am-abdulmueed",
+    "cloudflare-workers",
+    "decap-cms",
+    "github-pages",
+    "jekyll",
+    "open-source",
+    "personal-website",
+    "pluginstream",
+    "portfolio",
+    "static-site"
+   ]
+  },
+  {
+   "name": "Flow-Website",
+   "url": "https://github.com/am-abdulmueed/Flow-Website",
+   "text": "Website for the FLOW mobile and desktop app",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "pluginstream-extensions",
+   "url": "https://github.com/am-abdulmueed/pluginstream-extensions",
+   "text": "### 🔌 PluginStream Extensions Quickly fetch and download all provider plugins using the repository shortcode: **`pluginstream`**.  Go to **Settings ⚙️ ➔ Extensions ➔ Add Repository**, type `pluginstream`, and hit download on your preferred extensions.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "android",
+    "pluginstream",
+    "pluginstream-addons",
+    "pluginstream-apk",
+    "pluginstream-extensions",
+    "pluginstream-pages-dev",
+    "pluginstream-plugins",
+    "pluginstream-tv",
+    "pluginstreamextensions"
+   ]
+  },
+  {
+   "name": "3dicons",
+   "url": "https://github.com/am-abdulmueed/3dicons",
+   "text": "Beautifully crafted open-source 3d icons. 100+ unique icons in 4 styles and 3 camera angle.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "folio-2025",
+   "url": "https://github.com/am-abdulmueed/folio-2025",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Prism",
+   "url": "https://github.com/am-abdulmueed/Prism",
+   "text": "Prism is an open-source Flutter wallpapers and home screen setups app for Android and iOS, with community uploads, curated collections, and AI wallpaper generation.",
+   "fork": true,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "ads-json",
+   "url": "https://github.com/am-abdulmueed/ads-json",
+   "text": "Dynamic Ad Dialog System for Android apps — JSON powered, customizable UI.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "am-abdulmueed",
+    "android",
+    "cloudstream",
+    "json-config",
+    "kotlin",
+    "pluginstream",
+    "ui-ux",
+    "ads-dialog",
+    "offer-system"
+   ]
+  },
+  {
+   "name": "repo-json",
+   "url": "https://github.com/am-abdulmueed/repo-json",
+   "text": "manually fetch Json",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "offers",
+   "url": "https://github.com/am-abdulmueed/offers",
+   "text": "cpalead",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "PluginStream-Games",
+   "url": "https://github.com/am-abdulmueed/PluginStream-Games",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PowerShell",
+   "topics": []
+  },
+  {
+   "name": "tailwind-background",
+   "url": "https://github.com/am-abdulmueed/tailwind-background",
+   "text": "Beautiful Backgrounds for your next project. A curated collection of modern, copy-paste ready backgrounds. Crafted with Tailwind CSS for easy integration.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Dribbble-Clone",
+   "url": "https://github.com/am-abdulmueed/Dribbble-Clone",
+   "text": "This is an Clone of the Dribbble using html, css",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Miranda",
+   "url": "https://github.com/am-abdulmueed/Miranda",
+   "text": "Miranda",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Museos-Clone",
+   "url": "https://github.com/am-abdulmueed/Museos-Clone",
+   "text": "Museos-Clone",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "CUberto-Clone",
+   "url": "https://github.com/am-abdulmueed/CUberto-Clone",
+   "text": "This is an Clone of the Cuberto Website using html, css, js, gsap and sheryjs",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "apple-clone",
+   "url": "https://github.com/am-abdulmueed/apple-clone",
+   "text": "Apple Website Clone Using HTML CSS And JS",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "DrawIT",
+   "url": "https://github.com/am-abdulmueed/DrawIT",
+   "text": "A online web based drawing/presentation app made with nextjs!",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "url-sh",
+   "url": "https://github.com/am-abdulmueed/url-sh",
+   "text": "Supercharged URL Shortener Built with Next.js 14 & MongoDB",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "shadcn-cookie-consent",
+   "url": "https://github.com/am-abdulmueed/shadcn-cookie-consent",
+   "text": "Beautifully designed, customizable cookie consent for web built on top of shadcn-ui and tailwind-css!",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "cookie-consent",
+    "nextjs",
+    "shadcn-ui",
+    "shadcnui",
+    "tailwindcss"
+   ]
+  },
+  {
+   "name": "umarks",
+   "url": "https://github.com/am-abdulmueed/umarks",
+   "text": "Simple chrome extension to view all bookmarks in a web page",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Shield",
+   "url": "https://github.com/am-abdulmueed/Shield",
+   "text": "Open-Source end to end encrypted mfa password manager built with nextjs",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "crypto",
+    "encrypted",
+    "end-to-end-encryption",
+    "next-auth",
+    "nextjs14",
+    "open-source",
+    "password-manager",
+    "pwd",
+    "shadcn-ui"
+   ]
+  },
+  {
+   "name": "ai_agent",
+   "url": "https://github.com/am-abdulmueed/ai_agent",
+   "text": "An ai agent for coding & chat via terminal",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "bonsai",
+   "url": "https://github.com/am-abdulmueed/bonsai",
+   "text": "A flexible state management library with tree and flat state support, middleware, and dev tools.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "passbit",
+   "url": "https://github.com/am-abdulmueed/passbit",
+   "text": "An end-to-end password manager's backend using nitro.build!",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "passbit-app",
+   "url": "https://github.com/am-abdulmueed/passbit-app",
+   "text": "An highly end-to-end encrypted, mfa password manager android app (in dev)(stopped dev cuz of internship)!",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "therespectbot",
+   "url": "https://github.com/am-abdulmueed/therespectbot",
+   "text": "A powerful Discord moderation and respect system bot with auto mod, slash commands, and a dashboard!",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "bot",
+    "discord-bot",
+    "discord-js",
+    "nodejs"
+   ]
+  },
+  {
+   "name": "codebin",
+   "url": "https://github.com/am-abdulmueed/codebin",
+   "text": "an snippets sharing web app with output for developers & non-developers ( in dev )",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
