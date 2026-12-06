@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**am-abdulmueed/am-abdulmueed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m am-abdulmueed"></picture>
 
-Here are some ideas to get you started:
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="34.761%" alt=""></picture><a href="https://t.me/s/pluginstreamofficial"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="7.619%" alt="telegram"></picture></a><a href="https://instagram.com/am-abdulmueed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="7.619%" alt="instagram"></picture></a><a href="https://am-abdulmueed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="7.619%" alt="language"></picture></a><a href="mailto:am.abdulmueed3@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="7.619%" alt="mail"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="34.761%" alt=""></picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+
+<a href="https://github.com/am-abdulmueed/pluginstream"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pluginstream-dark.svg"><img src="assets/project-pluginstream-light.svg" width="49%" alt="pluginstream"></picture></a>&nbsp;<a href="https://github.com/am-abdulmueed/ai-base"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ai-base-dark.svg"><img src="assets/project-ai-base-light.svg" width="49%" alt="ai-base"></picture></a>
+
+<a href="https://github.com/am-abdulmueed/IDE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ide-dark.svg"><img src="assets/project-ide-light.svg" width="49%" alt="IDE"></picture></a>&nbsp;<a href="https://github.com/am-abdulmueed/MySocials"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mysocials-dark.svg"><img src="assets/project-mysocials-light.svg" width="49%" alt="MySocials"></picture></a>
+
+<a href="https://github.com/am-abdulmueed/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-portfolio-dark.svg"><img src="assets/project-portfolio-light.svg" width="49%" alt="portfolio"></picture></a>&nbsp;<a href="https://github.com/am-abdulmueed/codebin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-codebin-dark.svg"><img src="assets/project-codebin-light.svg" width="49%" alt="codebin"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-l-dark.svg"><img src="assets/button-l-light.svg" width="25.821%" alt=""></picture><a href="https://am-abdulmueed.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="22.417%" alt="My website"></picture></a><a href="https://github.com/am-abdulmueed?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="25.939%" alt="All repositories"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-r-dark.svg"><img src="assets/button-r-light.svg" width="25.821%" alt=""></picture>
+
+<a href="https://am-abdulmueed.me/m3readme?from=am-abdulmueed"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Designed by M3Readme"></picture></a>
+
+</div>
