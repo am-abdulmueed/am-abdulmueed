@@ -1,7 +1,7 @@
 {
- "key": "8454861d",
+ "key": "bb75eb68",
  "stars": 40,
- "contributions": 334,
+ "contributions": 336,
  "repos": 40,
  "followers": 6,
  "languages": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 7,
+    "c": 9,
     "day": 6,
     "today": true
    },
@@ -196,15 +196,6 @@
    "topics": []
   },
   {
-   "name": "codebin",
-   "url": "https://github.com/am-abdulmueed/codebin",
-   "text": "an snippets sharing web app with output for developers & non-developers ( in dev )",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
    "name": "ai-catalog",
    "url": "https://github.com/am-abdulmueed/ai-catalog",
    "text": "Hand-curated, searchable catalog of 500+ AI tools across 40+ categories - a fast, installable web app with 11 themes, instant search, tool detail views, offline support, SEO & accessibility.",
@@ -222,6 +213,26 @@
     "curated-list",
     "dark-mode",
     "directory"
+   ]
+  },
+  {
+   "name": "m3readme",
+   "url": "https://github.com/am-abdulmueed/m3readme",
+   "text": "Generate Material 3 Expressive GitHub profile READMEs with live preview, smart handle parsing, custom blocks, and auto-updating stats.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "github-profile-readme",
+    "material-3",
+    "material-design",
+    "material-you",
+    "profile-generator",
+    "readme-generator",
+    "am-abdulmueed",
+    "developer-tools",
+    "github-actions",
+    "svg-generator"
    ]
   }
  ],
