@@ -1,8 +1,8 @@
 {
- "key": "f446523c",
+ "key": "81fe7ef",
  "stars": 41,
- "contributions": 337,
- "repos": 40,
+ "contributions": 345,
+ "repos": 41,
  "followers": 6,
  "languages": [
   [
@@ -11,19 +11,19 @@
   ],
   [
    "JavaScript",
-   1649912
+   1851354
   ],
   [
    "HTML",
-   1120460
-  ],
-  [
-   "TypeScript",
-   342190
+   1171485
   ],
   [
    "CSS",
-   288174
+   397441
+  ],
+  [
+   "TypeScript",
+   346224
   ],
   [
    "Python",
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 8,
     "day": 7,
     "today": true
    },
@@ -128,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 10
  },
  "pins": [
@@ -222,7 +222,7 @@
   {
    "name": "m3readme",
    "url": "https://github.com/am-abdulmueed/m3readme",
-   "text": "Generate Material 3 Expressive GitHub profile READMEs with live preview, smart handle parsing, custom blocks, and auto-updating stats.",
+   "text": "Generate Material 3 Expressive GitHub profile READMEs with a live preview, then install the README and hourly-updating stats to your profile repository. Installable PWA with offline support, SEO and accessibility.",
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
@@ -287,7 +287,7 @@
   {
    "name": "m3readme",
    "url": "https://github.com/am-abdulmueed/m3readme",
-   "text": "Generate Material 3 Expressive GitHub profile READMEs with live preview, smart handle parsing, custom blocks, and auto-updating stats.",
+   "text": "Generate Material 3 Expressive GitHub profile READMEs with a live preview, then install the README and hourly-updating stats to your profile repository. Installable PWA with offline support, SEO and accessibility.",
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
@@ -379,6 +379,26 @@
    "topics": []
   },
   {
+   "name": "temp-mail",
+   "url": "https://github.com/am-abdulmueed/temp-mail",
+   "text": "A privacy-first disposable email web app. Get a temporary inbox instantly, read mail live, auto-grab OTP codes, and block trackers & risky links — in 11 themes. No backend, no accounts, no dependencies. Vanilla JS, installable PWA.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "10minutemail",
+    "burner-email",
+    "dark-mode",
+    "disposable-email",
+    "email",
+    "fake-email",
+    "frontend",
+    "guerrillamail",
+    "i18n",
+    "javascript"
+   ]
+  },
+  {
    "name": "am-abdulmueed",
    "url": "https://github.com/am-abdulmueed/am-abdulmueed",
    "text": "My GitHub profile",
@@ -410,7 +430,7 @@
   {
    "name": "justalink",
    "url": "https://github.com/am-abdulmueed/justalink",
-   "text": "Linkinbio that lives inside the address bar",
+   "text": "Serverless link-in-bio builder - design your card, sign in with GitHub and share a clean ?username link. Zero-database, installable PWA and offline-ready.",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
@@ -419,7 +439,12 @@
     "link-shortener",
     "linkinbio",
     "linkinbio-alternative",
-    "profile-page"
+    "profile-page",
+    "bio-link",
+    "github-gist",
+    "github-oauth",
+    "github-pages",
+    "link-in-bio"
    ]
   },
   {
